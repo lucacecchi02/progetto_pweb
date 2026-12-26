@@ -1,0 +1,130 @@
+nav{
+border: none;
+    background-color: #32467B;
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+    position: fixed;
+    text-align: center;
+    justify-content: center;
+    top: 0;
+    width: 20em;
+    z-index: 2000;
+    transition: left .3s ease-in-out 1ms;
+}
+.navigazione{
+    color:white;
+    margin: 10%;
+    font-size:1.2em;
+}
+#home{
+    font-size:1.5em;
+}
+
+.prenotazioni{
+    background-image: url("../img/6666912-prato-o-campo-da-calcio-con-erba-verde-morbida-spessa-un-pallone-da-calcio-con-motivi-standard-posizionato-per-calci-d-angolo-vista-dall-alto-campo-di-calcio-sfondo-o-carta-da-parati-3.jpg");
+  
+    background-size: cover;
+    width:100%;
+    height: 100vh;
+}
+
+.area-personale{
+    background-image: url("../img/pexels-photo-1171084.jpeg");
+   background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height: 100vh;
+
+}
+header{
+    min-height: 100px;
+}
+
+#dati_personali, #tornei, #prenotazioni{
+    border: solid 3px white;
+    margin-left: 30%;
+    width: 30%;
+    padding: 1rem;
+    border: solid 3px black;
+    background-color: rgba(255,255, 255, 0.75);
+    opacity: 1;
+
+}
+#tornei{
+    background-color: rgba(255,255, 255, 0.90);
+
+}
+
+.box{
+    margin-top: 40px;
+    display: block;
+}
+
+#prenotazioni{
+    text-align: center;
+
+   
+    
+}
+#prenotazioni .box {
+   
+    text-align: left; 
+    
+  }
+button{
+    background-color: red;
+    width:100px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+button:hover{
+    background-color: darkred;
+}
+.box.vecchio.nascondi{
+    display: none;
+}
+.invisible{
+    display: none;
+}
+h2,h1{
+    color:blue;
+}
+table{
+    border: solid 1pt black;
+    border-collapse: collapse;
+}
+td{
+    border:solid 1pt black;
+}
+#cancella_form{
+    visibility: hidden;
+}
+
+.tornei{
+    background-image: url("../img/25871863-calcio-o-calcio-astratto-sfondo-vettoriale.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width:100%;
+    
+}
+body,html{
+    width:100%;
+    height: 100vh;
+}
+.torneo{
+    font-size:1.2em;
+}
+#tornei table{
+    background-color: chartreuse;
+    border: solid 2px black;
+   
+}
+img{
+    max-width: 100%;
+}
+#tornei p{
+    font-weight: bold;
+    font-size: 1.2em;
+}

@@ -1,0 +1,136 @@
+#formLanciaSfida{
+    border: solid 1pt black;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 1em;
+    width:20%;
+    height: 70%;
+    margin:5%;
+    background-color: rgba(255,255, 255, 0.75);
+    opacity: 1;
+
+}
+input, select, label{
+    padding: 2px; 
+    margin-bottom: 10px; 
+   
+    border-radius: 3px; 
+    margin-bottom: 10px;
+}
+body,html {
+    height: 100vh;
+    width:100%;
+}
+
+body,html {
+    display: flex;
+
+    
+    background-image: url("../img/soccer-ball-on-grass-with-stadium-background-free-photo.jpg");
+    background-size: cover;
+}
+
+
+
+#sfide {
+    
+    width:37%;
+  
+    
+    border: solid 3px white;
+    margin-left: 10%;
+  
+    
+    padding: 1rem;
+    text-align: center;
+    overflow-y:scroll;
+   
+   
+    background-color: rgba(255,255, 255, 0.75);
+    opacity: 1;
+    
+   
+    
+}
+#sfide .box {
+   
+    text-align: left; 
+    
+  }
+
+
+
+.box{
+    margin-top: 40px;
+    display: block;
+}
+
+.cancella{
+    background-color: red;
+   
+}
+.accetta, #bStato{
+    background-color: chartreuse;
+    font-weight: bold;
+    font-size: 1rem;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.accetta:hover{
+    background-color:darkgreen;
+
+}
+.cancella, .accetta{
+    width:100px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 1rem;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h2,h1{
+    color:blue;
+    
+}
+h1{
+    font-size: 2.5em;
+}
+h2{
+    font-size: 1.7em;
+}
+
+#prenota{
+    background-color: chartreuse;
+    width: 150px;
+    height: 50px;
+    font-size: 1em;
+    color:white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#prenota:hover {
+    background-color: green;
+}
+.cancella:hover{
+    background-color: darkred;
+}
+i{
+    font-size: 17px;
+    margin-right:5px;
+
+}
+#accettaForm{
+    visibility: hidden;
+}
+#msg{
+    font-size:1.4em;
+    font-weight: bold;
+}

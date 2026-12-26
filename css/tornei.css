@@ -1,0 +1,228 @@
+.nascondi{
+    display: none;
+    
+}
+
+
+.container {
+    padding-top: 1em;
+    
+}
+
+body, html{
+height: 100%;    
+}
+body {
+    
+     width:100%;
+    
+    font-family: Georgia,"Times New Roman",serif;
+   padding:1rem;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 20px;
+
+    
+}
+
+h1 {
+    text-align: center; /* Allinea il testo al centro */
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+#testo{
+    font-size: 1.5em;
+    color: darkblue;
+}
+
+
+h3 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 10px;
+    margin-top:40px;
+}
+
+.iscriviti{
+    color: white;
+    height: 40px;
+    width:90px;
+    font-size: 1.2em;
+    margin-top:0;
+    
+}
+button{
+    margin-top: 10px;
+    background-color: chartreuse;
+    cursor: pointer;
+    width:50px;
+    height:30px;    
+    border: none;
+    border-radius: 5px;
+
+}
+
+.iscriviti:hover {
+    background-color: green;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="file"] {
+  
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: rgb(122, 226, 19);
+    color: white;
+    border: none;
+    height: 50px;
+    width:120px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background-color: green
+}
+
+
+
+td{
+    text-align: center;
+    border: solid 1pt black;
+    
+}
+
+table{
+    border-collapse: collapse;
+    border: solid 1pt black;
+    text-align: center;
+    width:100%;
+    margin-left: 20%;
+ 
+}
+
+
+#testo{
+    width:100%;
+}
+
+
+.etichetta {
+    font-size: 1.5em;
+    width:45%;
+    
+    
+}
+
+.scritta-cliccabile {
+    background-color: transparent;
+    border: none;
+    padding:0;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+   
+    width: 200px;
+    font-size: 1em;
+  
+}
+
+/* Stile per l'icona */
+.piu{
+    
+   
+        padding: 0;
+        font-size: 1.7em;
+        background-color: chartreuse;
+        border-radius: 50%; 
+        color: white;
+        width: 30px; 
+        height: 30px; 
+        display: flex;  
+        justify-content: center;  
+        margin-right: 5px;
+    
+}
+.titolo-container {
+   
+    align-items: center; 
+   
+    
+}
+.titolo-container, .container{
+   margin-top:0.5em;
+   padding-top:1em;
+   
+}
+.etichetta{
+    display: table-cell;
+    vertical-align: middle;
+  
+   
+    
+}
+.dettagli-form{
+   
+    display: table-cell;
+    vertical-align: middle;
+    
+}
+.dettagli{
+    background-color: lightskyblue;
+    font-weight: bold;
+    padding:0.3em;
+    margin-left: 20px;
+    height: 40px;
+    width:90px;
+
+}
+
+
+.table {
+    display: table;
+
+    width:40%;
+    margin-top:5%;
+    margin-left:3%;
+  
+    
+}
+
+figure {
+    margin-left: auto; /* Pushes the image to the right */
+    float: right;
+    margin-right:10%;
+    max-width:35%;
+    margin-top: 5%;
+    
+    
+   
+}
+.coppa{
+    max-width:700px;
+    
+    
+}
+figure{
+    margin-right: 20%;
+}
+.rosa{
+    margin-right: 10%;
+    width:80%;
+    
+}

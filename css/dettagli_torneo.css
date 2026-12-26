@@ -1,0 +1,120 @@
+#up{
+    display: flex;
+    min-height: 50%;
+    justify-content: space-around;
+    
+}
+body{
+    text-align: center;
+}
+.girone{
+    display: flex; /* Utilizza il layout flessibile */
+    flex-direction: column;
+    background-color: cornflowerblue;
+    min-height: 50%;
+
+    width:22%;   
+    border-radius:15px;
+    text-align: center;
+    align-items: center;
+}
+.etichetta-girone {
+    margin: 0; /* Rimuove il margine predefinito dell'h3 */
+color:white;
+
+padding: 10px; /* Padding interno */
+width:50%;
+margin-top:5%;
+margin-bottom:5%;
+}
+#girone-A .etichetta-girone{
+    background-color: red;
+}
+
+
+#girone-B .etichetta-girone{
+    background-color: yellow;
+}
+
+
+#girone-C .etichetta-girone{
+    background-color:  chartreuse;
+}
+
+
+#girone-D .etichetta-girone{
+    background-color: orange;
+}
+td{
+    padding-right:20px;
+}
+table tr td:first-child {
+    font-weight: bold;
+  }
+
+h1{
+    color:darkblue;
+    font-size: 3em;
+}
+h2{
+    font-size: 2.5em;
+    color: red;
+}
+.utente{
+    color:chartreuse;
+}
+.girone div,p{
+    margin:0;
+    padding:0;
+    margin-bottom:5px;
+
+    
+   
+}
+
+
+.giornata {
+    margin-bottom: 20px; 
+    text-align: center;
+    align-items: center;
+}
+
+.giornata p {
+    display: block;
+  
+}
+.invia_risultato>input{
+    width:37px;
+    height:37px;
+
+}
+.partita{
+    display: flex;
+    align-items: center;
+    text-align: center;
+ 
+
+}
+
+form{
+    margin-top: 15%;
+}
+
+.risultato{
+    margin-top: 8%;
+    font-size:1.3em;
+  
+}
+.r{
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+.risultato{
+    display: inline;
+    width:50px;
+    margin-left: 0;
+}
+.r p{
+    margin-right: 0;
+}

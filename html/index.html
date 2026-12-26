@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang='it'>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Luca Cecchi">
+        <link rel="stylesheet" type="text/css" href="../css/progetto_pweb.css">
+        <link rel="icon" href="../icons/calcio.ico" type="image/ico">
+        
+        <script src="../js/progetto_pweb.js"></script>
+
+        <title> 4 Strade Sports Centre-Home</title>
+
+       
+
+
+
+
+    </head>
+    <div id="login1">
+                
+        <form method="POST" id ="formlogin" action="../php/login.php">
+            <label>
+                Username:
+            </label>
+            <input id="Username1" name="username1" type="text" pattern="^(.*[a-zA-Z]){4,}.*$" required autocomplete="username">
+            
+            <label>
+                Password:
+            </label>
+            <input id="Password1" name="password1" type="password" pattern="^(?=.*[A-Z])(?=.*[!@#$%^&*()_+{}\[\]:;&lt;>,.?~\\-]).{8,}$" required autocomplete="current-password">
+          
+                <button id="button1" onclick="login()" >Accedi</button>
+    
+           
+            <p>
+                Non sei ancora registrato? Registrati <a href="../php/registrazione.php">qui</a>
+            </p>
+        </form>
+                             
+         </div>
+    <body onload="loggatof()">
+        <div id="sfondo">
+             
+            
+        <header >
+            <span id="quattro"> 4 </span>
+            <span id=resto_del_titolo>
+            Strade Sports Centre
+        </span>
+        </header>
+  
+   
+        <nav class="menu">
+            
+        
+        
+               <a class="navigazione" href="../php/calcetto_5_7.php">Prenotazioni</a>
+               <a class="navigazione" href="../php/tornei.php">Tornei</a>
+               <a class="navigazione"  id="area_personale" onclick="areaPersonale()" href="#">Area personale</a>
+               <a class="navigazione" href="#Contatti">Contatti</a>
+                <p  id="scritta"> menu</p>
+         
+
+
+        </nav>
+
+        
+  
+        <button id="accedi" onclick="accedi()" >Accedi</button>   
+
+    <div id= "container">
+        <i class="arrow-right" onclick="ScorriF(1,0)">&rarr;</i>
+        <i class="arrow-left" onclick="ScorriF(-1,0)">&larr;</i>
+        <p class="scritta_scorrevole visibile">
+            Campi Calcio a 5
+        </p>
+        <p class= "scritta_scorrevole">
+            Campi Calcio a 7
+        </p>
+        <p class="scritta_scorrevole">
+            Campi Coperti
+        </p>
+        <p class="scritta_scorrevole">
+            Tornei
+        </p>
+    
+        <div id="image-container">
+        <img id="campo_aperto" class="immagini_scorrevoli visible" src="../img/calcetto.jpg" alt="campodacalcetto">
+        <img id="campo_coperto" class="immagini_scorrevoli" src="../img/campo_coperto.jpg" alt="campocoperto" >
+        <img id="campi" class="immagini_scorrevoli" src="../img/Referenze-calcio-7.jpg" alt="campodallalto">
+        <img id="calcioa7" class="immagini_scorrevoli" src="../img/calcioa7.jpg" alt="campoa7">
+    </div> 
+
+    </div>
+ 
+
+        <main>
+           
+            <div id="left-content">
+            <img src="../img/prenota_on_line.jpg" alt="prenota">
+            
+            <p>E per i più competitivi: iscrivi la tua squadra ai nostri tornei!</p>
+
+
+        </div>
+            <div id="right-content">
+            <p>
+            Prenota in qualsiasi momento un campo per le tue partite di calcetto e calcio a 7 tra amici!
+            Registrati e seleziona Data, ora e campo che preferisci!
+            </p>
+            
+
+            <img src="../img/coppa.jpg"alt="coppa">
+        </div>
+
+           
+        </main>
+            
+    
+
+            
+        
+            <footer>
+                Contatti:
+        
+                <a id="Contatti" href="mailto:prenotailtuocampo@gmail.com">email</a>
+                <br>
+
+                Dove siamo: <a href="https://www.google.com/maps/place/56031+Quattro+Strade+PI/@43.711049,10.6487266,15z/data=!4m6!3m5!1s0x132a76549bbe41f5:0xe1e88ac7abe28e7!8m2!3d43.7098408!4d10.6597811!16s%2Fg%2F11b6gggvdd?entry=ttu" target="_blank">Quattro Strade, Bientina(PI) 56031</a>
+                <br>
+                Guida: <a href="guida.html">Guida</a>
+        
+            </footer>
+        </div>
+  
+
+    </body>
+
+    
+        
+    
+  </html>
